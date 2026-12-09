@@ -23,6 +23,7 @@ scoreboard objectives add mob_manager.used.bell minecraft.custom:minecraft.bell_
 
 ##apply default values on first load
 execute unless data storage eden:settings mob_manager.sulfur_cube run data modify storage eden:settings mob_manager.sulfur_cube set value {bodyicon:"sulfur_cube_spawn_egg",type:"sulfur_cube",scale_min:100,mobhead:0.25,allow_mob:enabled,allow_mob_initial:false,mobhead_initial:25,locator_color:"64e764",locator_range:8,scale_max:100,health:100,tempt_range:100,follow_range:100,safe_fall:100,move_speed:100,burn:enabled,pickup:enabled,silent:disabled,drown:enabled,breed:enabled,burn_initial:false,pickup_initial:false,silent_initial:true,drown_initial:false,breed_initial:false,command_template:",tempt_range:$(tempt_range),mobhead:$(mobhead),allow_mob:$(allow_mob),locator_color:\'$(locator_color)\',locator_range:$(locator_range),pickup:$(pickup),scale_min:$(scale_min),scale_max:$(scale_max),health:$(health),follow_range:$(follow_range),safe_fall:$(safe_fall),move_speed:$(move_speed),burn:$(burn),silent:$(silent),drown:$(drown),breed:$(breed)}"}
+execute unless data storage eden:settings mob_manager.frostbite run data modify storage eden:settings mob_manager.frostbite set value {bodyicon:"frostbite_spawn_egg",type:"frostbite",attck_dmg:100,mobhead:0.25,allow_mob:enabled,allow_mob_initial:false,mobhead_initial:25,locator_color:"8b0000",locator_range:16,scale_min:90,scale_max:110,health:100,follow_range:100,safe_fall:100,move_speed:100,burn:enabled,pickup:enabled,silent:disabled,drown:enabled,burn_initial:false,pickup_initial:false,silent_initial:true,drown_initial:false,command_template:",mobhead:$(mobhead),allow_mob:$(allow_mob),locator_color:\'$(locator_color)\',locator_range:$(locator_range),pickup:$(pickup),attck_dmg:$(attck_dmg),scale_min:$(scale_min),scale_max:$(scale_max),health:$(health),follow_range:$(follow_range),safe_fall:$(safe_fall),move_speed:$(move_speed),burn:$(burn),silent:$(silent),drown:$(drown)}"}
 execute unless data storage eden:settings mob_manager.misc run function mob_manager:default_values
 
 ##fix Stray Ice drop chance stored as 10 (1000%) instead of 0.1 in versions before 3.9
@@ -63,4 +64,4 @@ function mob_manager:database/create
 function mob_manager:start
 
 ##set data pack version
-data modify storage eden:datapack nice_mob_manager.version set value "4.6"
+data modify storage eden:datapack nice_mob_manager.version set value "4.7"

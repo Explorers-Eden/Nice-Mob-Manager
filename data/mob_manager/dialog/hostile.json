@@ -200,6 +200,22 @@
   "label": [
     {
       "atlas": "minecraft:items",
+      "sprite": "minecraft:item/frostbite_spawn_egg"
+    },
+    " ",
+    {
+      "translate": "entity.minecraft.frostbite"
+    }
+  ],
+  "action": {
+    "type": "minecraft:run_command",
+    "command": "function mob_manager:dialog/dynamic/hostile with storage eden:settings mob_manager.frostbite"
+  }
+},
+{
+  "label": [
+    {
+      "atlas": "minecraft:items",
       "sprite": "minecraft:item/ghast_spawn_egg"
     },
     " ",

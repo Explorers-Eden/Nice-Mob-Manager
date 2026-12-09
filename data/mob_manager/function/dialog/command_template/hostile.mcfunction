@@ -55,6 +55,7 @@ data modify storage eden:settings mob_manager.illusioner merge from storage eden
 data modify storage eden:settings mob_manager.wither merge from storage eden:settings mob_manager.all_hostile
 data modify storage eden:settings mob_manager.ender_dragon merge from storage eden:settings mob_manager.all_hostile
 data modify storage eden:settings mob_manager.parched merge from storage eden:settings mob_manager.all_hostile
+data modify storage eden:settings mob_manager.frostbite merge from storage eden:settings mob_manager.all_hostile
 
 data modify storage eden:settings mob_manager.blaze.type set value "blaze"
 data modify storage eden:settings mob_manager.bogged.type set value "bogged"
@@ -90,3 +91,4 @@ data modify storage eden:settings mob_manager.illusioner.type set value "illusio
 data modify storage eden:settings mob_manager.wither.type set value "wither"
 data modify storage eden:settings mob_manager.ender_dragon.type set value "ender_dragon"
 data modify storage eden:settings mob_manager.parched.type set value "parched"
+data modify storage eden:settings mob_manager.frostbite.type set value "frostbite"

@@ -204,6 +204,11 @@
     "mob_manager:wandering_trader/miniblock/mini_orange_poplar_leaves",
     "mob_manager:wandering_trader/miniblock/mini_red_poplar_leaves",
     "mob_manager:wandering_trader/miniblock/mini_yellow_poplar_leaves",
+    "mob_manager:wandering_trader/miniblock/mini_polished_calcite",
+    "mob_manager:wandering_trader/miniblock/mini_polished_calcite_bricks",
+    "mob_manager:wandering_trader/miniblock/mini_calcite_pillar",
+    "mob_manager:wandering_trader/miniblock/mini_packed_ice_bricks",
+    "mob_manager:wandering_trader/miniblock/mini_chiseled_packed_ice",
     "mob_manager:wandering_trader/plushie/warden_plushie",
     "mob_manager:wandering_trader/plushie/creeper_plushie",
     "mob_manager:wandering_trader/plushie/soft_plushie",
@@ -344,6 +349,7 @@
     "mob_manager:wandering_trader/plushie/golden_dragon_plushie_11",
     "mob_manager:wandering_trader/plushie/golden_dragon_plushie_12",
     "mob_manager:wandering_trader/plushie/golden_dragon_plushie_13",
+    "mob_manager:wandering_trader/plushie/frostbite_plushie",
     "mob_manager:wandering_trader/treasure_book"
   ]
 }

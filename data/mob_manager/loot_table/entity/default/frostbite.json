@@ -1,0 +1,54 @@
+{
+  "type": "minecraft:entity",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:player_head",
+          "weight": 1,
+          "modifier": [
+            {
+              "type": "set_components",
+              "components": {
+                "minecraft:note_block_sound": "minecraft:entity.frostbite.ambient",
+                "minecraft:profile": {
+                  "texture": "minecraft:entity/zombie/frostbite"
+                },
+                "minecraft:item_name": {
+                  "translate": "entity.minecraft.frostbite"
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "condition": {
+        "type": "minecraft:all_of",
+        "terms": [
+          {
+            "type": "killed_by_player"
+          },
+          {
+            "type": "minecraft:random_chance",
+            "chance": {
+              "type": "minecraft:storage",
+              "storage": "eden:settings",
+              "path": "mob_manager.frostbite.mobhead"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "value": "minecraft:entities/frostbite"
+        }
+      ]
+    }
+  ]
+}
